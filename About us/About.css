@@ -1,7 +1,7 @@
 
-/* ==============================
-   RÉINITIALISATION
-============================== */
+/* ========================================
+   RESET GENERAL
+======================================== */
 
 * {
     margin: 0;
@@ -9,10 +9,15 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, Helvetica, sans-serif;
-    overflow-x: hidden;
     color: #222;
+    background-color: #fff;
+    line-height: 1.6;
 }
 
 img {
@@ -22,31 +27,25 @@ img {
 
 a {
     text-decoration: none;
-    white-space: nowrap;
-    color: black;
+    color: inherit;
 }
 
-a:hover {
-    color: rgb(38, 115, 187);
-}
-
-/* ==============================
+/* ========================================
    HEADER
-============================== */
+======================================== */
 
 .header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
     width: 100%;
     min-height: 75px;
     padding: 8px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     gap: 20px;
+    background-color: #fff;
 }
 
 .logo {
-    display: flex;
-    align-items: center;
     flex-shrink: 0;
 }
 
@@ -60,286 +59,297 @@ a:hover {
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    flex-wrap: nowrap;
     gap: 30px;
+    flex-wrap: wrap;
 }
 
 .menu a {
     font-size: 15px;
-    white-space: nowrap;
+    font-weight: 500;
     color: #222;
+    transition: 0.3s;
 }
 
-.menu a:hover {
-    color: rgb(38, 115, 187);
+.menu a:hover,
+.menu a.active {
+    color: #1090cb;
 }
 
-.menu .buton {
-    padding: 10px 18px;
-    border: none;
-    border-radius: 5px;
-    background-color: rgb(38, 115, 187);
+.menu .contact-link {
+    background-color: #1090cb;
     color: white;
-    cursor: pointer;
+    padding: 10px 22px;
+    border-radius: 6px;
 }
 
-.menu .buton:hover {
-    background-color: rgb(20, 85, 150);
+.menu .contact-link:hover {
+    background-color: #0875a9;
+    color: white;
 }
 
 .ligne {
-    margin-top: 5px;
     border: none;
-    border-top: 1px solid #ddd;
+    border-top: 1px solid #eee;
 }
 
-.box {
-    color: rgb(11, 110, 240);
-}
-
-/* ==============================
+/* ========================================
    BANNER
-============================== */
+======================================== */
+
+.banner {
+    width: 100%;
+    background-color: rgb(225, 246, 248);
+    padding: 65px 6%;
+}
 
 .parent {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 50px;
-    max-width: 1200px;
-    margin: 70px auto 0;
-    padding: 0 5%;
+    gap: 60px;
 }
 
 .pere {
-    display: flex;
-    align-items: center;
-    gap: 20px;
+    position: relative;
     width: 50%;
+    min-height: 380px;
 }
 
-.pere img {
+.image-one {
+    width: 75%;
+    height: 350px;
     object-fit: cover;
     border-radius: 8px;
 }
 
-.pere img:first-child {
-    width: 45%;
-    height: 250px;
-}
-
-.pere img:last-child {
-    width: 55%;
-    height: 350px;
-}
-
-.mer {
-    margin-top: 80px;
+.image-two {
+    position: absolute;
+    width: 48%;
+    height: 220px;
+    object-fit: cover;
+    right: 0;
+    bottom: 0;
+    border: 8px solid rgb(225, 246, 248);
+    border-radius: 8px;
 }
 
 .boxer {
-    flex: 1;
-    min-width: 0;
-    margin-left: 20px;
+    width: 45%;
+}
+
+.box {
+    display: inline-block;
+    padding: 7px 18px;
+    margin-bottom: 18px;
+    background-color: #e0f2fe;
+    color: #1090cb;
+    border-radius: 5px;
+    font-weight: bold;
 }
 
 .boxer h2 {
-    font-size: 30px;
-    line-height: 1.4;
+    font-size: 34px;
+    line-height: 1.3;
     margin-bottom: 20px;
 }
 
-.boxer p {
-    line-height: 1.8;
+.boxer > p:last-child {
+    font-size: 16px;
+    color: #555;
 }
 
-/* ==============================
+/* ========================================
    SECTION IMAGES
-============================== */
+======================================== */
 
 .image {
+    width: 88%;
+    max-width: 1200px;
+    margin: 70px auto;
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 30px;
-    margin: 50px 7%;
 }
 
 .image img {
-    width: 46%;
+    width: 50%;
     height: 300px;
     object-fit: cover;
     border-radius: 8px;
 }
 
-/* ==============================
-   SECTION TOP
-============================== */
+/* ========================================
+   PRESENTATION
+======================================== */
 
 .top {
-    max-width: 1100px;
-    margin: 90px auto;
-    padding: 0 5%;
+    width: 90%;
+    max-width: 850px;
+    margin: 80px auto;
     text-align: center;
 }
 
 .top h2 {
-    font-size: 30px;
-    line-height: 1.5;
-    margin-bottom: 20px;
+    font-size: 32px;
+    line-height: 1.4;
+    margin-bottom: 25px;
 }
 
 .top p {
+    font-size: 16px;
     line-height: 1.8;
-    color: #555;
+    color: #666;
 }
 
-.bleue {
-    color: rgb(11, 110, 240);
-}
-
-/* ==============================
-   SECTION SERVICES
-============================== */
+/* ========================================
+   SERVICES
+======================================== */
 
 .type {
+    width: 88%;
+    max-width: 1200px;
+    margin: 90px auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 40px;
-    max-width: 1200px;
-    margin: 80px auto;
-    padding: 0 5%;
+    gap: 60px;
 }
 
-.type > div:first-child {
-    width: 45%;
-}
-
-.type h2 {
-    font-size: 28px;
-    line-height: 1.5;
-    margin-bottom: 20px;
-}
-
-.type p {
-    line-height: 1.8;
-    color: #555;
+.type-text {
+    width: 43%;
 }
 
 .xa {
-    height: 3px;
-    width: 70px;
-    margin-bottom: 25px;
-    background-color: rgb(115, 3, 143);
+    width: 55px;
+    height: 4px;
     border: none;
+    background-color: #1090cb;
+    margin-bottom: 25px;
 }
 
-/* BLOC SERVICES */
+.type-text h2 {
+    font-size: 30px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.type-text p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.bouton {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #1090cb;
+    color: white;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    background-color: #0875a9;
+}
 
 .invisible {
+    width: 52%;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
-    width: 50%;
-    min-height: 250px;
-    padding: 30px;
-    border-radius: 12px;
-    background-color: rgb(236, 241, 241);
 }
 
 .lot {
-    display: flex;
-    align-items: center;
-    gap: 15px;
     min-width: 0;
+    padding: 20px 15px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.lot:hover {
+    transform: translateY(-5px);
 }
 
 .icone {
-    width: 65px;
-    height: 65px;
-    flex-shrink: 0;
+    width: 100%;
+    height: 140px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    border-radius: 8px;
 }
 
 .icone img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 8px;
 }
 
 .pit {
-    font-size: 16px;
-    margin: 0;
-    white-space: normal;
+    font-size: 17px;
+    color: #222;
 }
 
-.bouton {
-    display: inline-block;
-    background-color: rgb(247, 244, 244);
-    color: rgb(38, 115, 187);
-    border: 1px solid rgb(38, 115, 187);
-    padding: 12px 25px;
-    border-radius: 5px;
-    margin-top: 20px;
-    cursor: pointer;
-}
+/* ========================================
+   TEAM
+======================================== */
 
-.bouton:hover {
-    background-color: rgb(38, 115, 187);
-    color: white;
+.team {
+    width: 88%;
+    max-width: 1200px;
+    margin: 100px auto;
+    text-align: center;
 }
-
-/* ==============================
-   SECTION ÉQUIPE
-============================== */
 
 .bo {
-    margin: 90px 5% 30px;
-    font-size: 30px;
+    font-size: 32px;
+    margin-bottom: 45px;
 }
 
 .typer {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 25px;
-    max-width: 1200px;
-    margin: 40px auto 0;
-    padding: 0 5%;
 }
 
-.typer img {
-    width: 100%;
-    height: 280px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.typere {
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    margin: 15px 5%;
-    white-space: normal;
-}
-
-.typere p {
-    flex: 1;
+.member {
+    min-width: 0;
     text-align: center;
 }
 
-.rp, .ru, .ro, .ri, .ra {
-    margin-left: 0;
+.member img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
 }
 
-/* ==============================
+.member p {
+    color: #1090cb;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.member h3 {
+    font-size: 17px;
+}
+
+/* ========================================
    NEWSLETTER
-============================== */
+======================================== */
 
 .page {
-    background-color: rgb(219, 243, 243);
-    min-height: 250px;
-    margin-top: 100px;
-    padding: 45px 5%;
+    width: 100%;
+    padding: 65px 20px;
+    background-color: #e8f4fa;
 }
 
 .centre {
@@ -347,158 +357,200 @@ a:hover {
 }
 
 .page h2 {
-    line-height: 1.5;
-    margin-bottom: 25px;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 30px;
+    line-height: 1.4;
 }
 
 .page form {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
+    max-width: 550px;
+    margin: auto;
 }
 
 .form {
-    height: 45px;
-    width: min(450px, 65%);
-    padding: 10px 15px;
-    border: none;
-    border-radius: 5px;
-    background-color: white;
+    width: 65%;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
 }
 
-button {
-    min-height: 40px;
-    padding: 10px 20px;
+.form:focus {
+    border-color: #1090cb;
+}
+
+.page button {
+    padding: 15px 22px;
     border: none;
-    border-radius: 5px;
-    background-color: black;
+    border-radius: 6px;
+    background-color: #1090cb;
     color: white;
+    font-weight: bold;
     cursor: pointer;
+    transition: 0.3s;
 }
 
-/* ==============================
+.page button:hover {
+    background-color: #0875a9;
+}
+
+/* ========================================
    FOOTER
-============================== */
+======================================== */
 
 .footer {
-    padding: 40px 5% 20px;
+    width: 100%;
+    padding: 55px 6% 20px;
+    background-color: #fff;
 }
 
-.footer .logo {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 30px;
-    margin: 0 0 30px;
-}
-
-.final {
-    display: flex;
-    gap: 30px;
-}
-
-.debut {
-    margin-top: 10px;
-}
-
-.milieu {
+.footer-top {
+    max-width: 1200px;
+    margin: auto;
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: 1fr 3fr;
+    gap: 50px;
+    padding-bottom: 35px;
+}
+
+.footer-brand img {
+    width: 110px;
+    height: auto;
+    margin-bottom: 20px;
+    object-fit: contain;
+}
+
+.footer-brand h4 {
+    font-size: 15px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.footer-info {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.5fr auto;
     gap: 25px;
-    margin: 20px 0 30px;
+    align-items: start;
 }
 
-.milieu p {
+.footer-info p {
+    font-size: 14px;
     line-height: 1.8;
+    color: #555;
 }
 
-.o {
+.social {
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
+    gap: 12px;
 }
 
-.o a {
-    color: rgb(38, 115, 187);
-    font-size: 20px;
+.social a {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e8f4fa;
+    color: #1090cb;
+    border-radius: 50%;
+    transition: 0.3s;
 }
 
-.o a:hover {
-    color: #111;
+.social a:hover {
+    background-color: #1090cb;
+    color: white;
 }
 
-.footer hr {
+.footer > hr {
     border: none;
     border-top: 1px solid #ddd;
-    margin-bottom: 20px;
+    margin: 15px 0 20px;
 }
 
-/* ==============================
+.copyright {
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+}
+
+/* ========================================
    TABLETTES
-============================== */
+======================================== */
 
 @media screen and (max-width: 992px) {
 
     .header {
-        padding: 10px 3%;
-    }
-
-    .logo img {
-        width: 90px;
+        padding: 12px 4%;
     }
 
     .menu {
-        gap: 17px;
-    }
-
-    .menu a {
-        font-size: 13px;
+        gap: 18px;
     }
 
     .parent {
-        gap: 25px;
+        gap: 35px;
     }
 
     .boxer h2 {
-        font-size: 25px;
+        font-size: 28px;
+    }
+
+    .pere {
+        min-height: 320px;
+    }
+
+    .image-one {
+        height: 300px;
+    }
+
+    .image-two {
+        height: 180px;
     }
 
     .type {
-        gap: 25px;
+        gap: 35px;
     }
 
-    .invisible {
-        padding: 20px;
-        gap: 15px;
+    .type-text h2 {
+        font-size: 25px;
     }
 
-    .pit {
-        font-size: 14px;
+    .typer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
     }
 
-    .typer img {
-        height: 230px;
+    .member img {
+        height: 280px;
     }
 
-    .milieu {
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-info {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
-/* ==============================
-   TÉLÉPHONES
-============================== */
+/* ========================================
+   TELEPHONES
+======================================== */
 
-@media screen and (max-width: 650px) {
-
-    /* HEADER */
+@media screen and (max-width: 600px) {
 
     .header {
         flex-direction: column;
-        min-height: auto;
-        padding: 15px;
+        padding: 15px 4%;
         gap: 15px;
     }
 
@@ -507,8 +559,8 @@ button {
     }
 
     .menu {
+        width: 100%;
         justify-content: center;
-        flex-wrap: wrap;
         gap: 12px 18px;
     }
 
@@ -516,126 +568,127 @@ button {
         font-size: 13px;
     }
 
-    /* BANNER */
+    .menu .contact-link {
+        padding: 8px 12px;
+    }
+
+    .banner {
+        padding: 40px 5%;
+    }
 
     .parent {
         flex-direction: column;
-        margin: 40px auto 0;
-        padding: 0 5%;
+        gap: 35px;
     }
 
     .pere {
         width: 100%;
-        gap: 10px;
+        min-height: 280px;
     }
 
-    .pere img:first-child {
-        height: 200px;
-    }
-
-    .pere img:last-child {
+    .image-one {
+        width: 85%;
         height: 260px;
     }
 
-    .mer {
-        margin-top: 40px;
+    .image-two {
+        width: 48%;
+        height: 155px;
+        border-width: 5px;
     }
 
     .boxer {
         width: 100%;
-        margin: 25px 0 0;
-        text-align: center;
     }
 
     .boxer h2 {
-        font-size: 24px;
+        font-size: 25px;
     }
 
-    /* IMAGES */
-
     .image {
+        width: 90%;
+        margin: 45px auto;
         flex-direction: column;
-        margin: 35px 5%;
-        gap: 15px;
+        gap: 20px;
     }
 
     .image img {
         width: 100%;
-        height: 220px;
+        height: 230px;
     }
 
-    /* TOP */
-
     .top {
-        margin: 50px auto;
+        margin: 55px auto;
     }
 
     .top h2 {
-        font-size: 24px;
+        font-size: 25px;
     }
-
-    /* SERVICES */
 
     .type {
+        width: 90%;
+        margin: 60px auto;
         flex-direction: column;
-        margin: 50px auto;
-        padding: 0 5%;
+        gap: 35px;
     }
 
-    .type > div:first-child,
+    .type-text,
     .invisible {
         width: 100%;
     }
 
-    .type > div:first-child {
-        text-align: center;
-    }
-
-    .xa {
-        margin: 0 auto 25px;
+    .type-text h2 {
+        font-size: 25px;
     }
 
     .invisible {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        padding: 15px;
-        gap: 20px 10px;
+        gap: 15px;
     }
 
     .lot {
-        flex-direction: column;
-        text-align: center;
+        padding: 12px;
     }
 
-    /* ÉQUIPE */
+    .icone {
+        height: 110px;
+    }
+
+    .pit {
+        font-size: 14px;
+    }
+
+    .team {
+        margin: 65px auto;
+    }
 
     .bo {
-        margin: 50px 5% 25px;
-        text-align: center;
+        font-size: 27px;
+        margin-bottom: 30px;
     }
 
     .typer {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px 12px;
-        margin: 25px auto;
+        gap: 25px 15px;
     }
 
-    .typer img {
-        height: 200px;
+    .member img {
+        height: 190px;
     }
 
-    .typere {
-        display: none;
+    .member h3 {
+        font-size: 14px;
     }
-
-    /* NEWSLETTER */
 
     .page {
-        margin-top: 50px;
-        padding: 35px 5%;
+        padding: 45px 15px;
+    }
+
+    .page h2 {
+        font-size: 24px;
     }
 
     .page form {
         flex-direction: column;
+        width: 100%;
     }
 
     .form {
@@ -646,27 +699,23 @@ button {
         width: 100%;
     }
 
-    /* FOOTER */
-
-    .footer .logo {
-        flex-direction: column;
-        align-items: flex-start;
+    .footer {
+        padding: 40px 5% 20px;
     }
 
-    .final {
-        gap: 25px;
-        flex-wrap: wrap;
+    .footer-info {
+        grid-template-columns: 1fr;
+        gap: 20px;
     }
 
-    .milieu {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 25px 15px;
+    .social {
+        justify-content: flex-start;
     }
 }
 
-/* ==============================
-   PETITS TÉLÉPHONES
-============================== */
+/* ========================================
+   PETITS TELEPHONES
+======================================== */
 
 @media screen and (max-width: 380px) {
 
@@ -682,15 +731,15 @@ button {
         grid-template-columns: 1fr;
     }
 
-    .typer {
-        grid-template-columns: 1fr;
+    .icone {
+        height: 160px;
     }
 
-    .typer img {
-        height: 260px;
+    .member img {
+        height: 155px;
     }
 
-    .milieu {
-        grid-template-columns: 1fr;
+    .member h3 {
+        font-size: 13px;
     }
 }
