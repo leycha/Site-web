@@ -555,3 +555,161 @@ button {
         text-align: center;
     }
 }
+
+/* =====================================
+   CORRECTIONS RESPONSIVE FINALES
+===================================== */
+
+/* TABLETTES */
+@media screen and (min-width: 601px) and (max-width: 992px) {
+
+    .header {
+        justify-content: center;
+    }
+
+    .menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    ul {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .daba,
+    .awa {
+        justify-content: center;
+    }
+
+    .taille,
+    .tailler {
+        width: 25%;
+        min-width: 90px;
+    }
+
+    .type {
+        flex-direction: row;
+    }
+
+    .type > * {
+        flex: 1 1 250px;
+    }
+
+    .flash {
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .typer,
+    .typere {
+        justify-content: center;
+    }
+
+    .form {
+        width: 40%;
+    }
+
+    .logo,
+    .milieu,
+    .final {
+        gap: 25px;
+    }
+}
+
+/* TÉLÉPHONES */
+@media screen and (max-width: 600px) {
+
+    .menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+        font-size: 14px;
+    }
+
+    .services {
+        width: 100%;
+    }
+
+    .daba,
+    .awa {
+        flex-direction: column;
+    }
+
+    .type {
+        width: auto;
+    }
+
+    .type > * {
+        flex: 1 1 100%;
+    }
+
+    .flash {
+        flex-direction: column;
+    }
+
+    .typer,
+    .typere {
+        width: auto;
+    }
+
+    .page form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .form {
+        width: 100%;
+        max-width: 350px;
+        margin: 0;
+    }
+
+    .page button {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .o {
+        margin-right: 0;
+    }
+}
+
+/* PETITS TÉLÉPHONES */
+@media screen and (max-width: 380px) {
+
+    .banner {
+        padding: 20px 10px;
+    }
+
+    .texte,
+    .text {
+        font-size: 13px;
+    }
+
+    .taille,
+    .tailler {
+        width: 70%;
+    }
+
+    .bo {
+        margin: 30px 10px;
+    }
+
+    .page h2 {
+        font-size: 20px;
+    }
+
+    .logo {
+        margin: 0 10px;
+    }
+}

@@ -476,3 +476,183 @@ input {
         font-size: 13px;
     }
 }
+
+/* =====================================
+   RESPONSIVE - AMÉLIORATIONS
+===================================== */
+
+/* Tablettes */
+@media screen and (max-width: 992px) {
+
+    .header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .banner {
+        align-items: center;
+    }
+
+    .banner > img {
+        width: 48%;
+    }
+
+    .corps {
+        justify-content: center;
+    }
+
+    .groupe {
+        max-width: 600px;
+        gap: 25px;
+    }
+
+    .logo,
+    .final {
+        gap: 30px;
+    }
+}
+
+/* Mobiles */
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .header {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .menu {
+        width: 100%;
+    }
+
+    ul {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 15px;
+        font-size: 14px;
+    }
+
+    .banner {
+        width: 100%;
+        flex-direction: column;
+        padding: 0 20px;
+    }
+
+    .banner > img {
+        width: 100%;
+        max-height: 280px;
+        object-fit: cover;
+    }
+
+    .haut {
+        width: 100%;
+        margin: 15px 0;
+        text-align: center;
+    }
+
+    .haut img {
+        width: 80px;
+        margin: auto;
+    }
+
+    .haut h2 {
+        font-size: 24px;
+    }
+
+    .corps {
+        width: 100%;
+        padding: 0 20px;
+        margin: 30px auto;
+        align-items: flex-start;
+    }
+
+    .corps p {
+        width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    .page {
+        width: 100%;
+        padding: 35px 15px;
+    }
+
+    .groupe {
+        width: 100%;
+        max-width: 100%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .groupe div {
+        width: 100%;
+        min-width: 0;
+    }
+
+    input,
+    .longueur,
+    .longueure,
+    .large,
+    .larger {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .logo {
+        margin: 0;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .final {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .milieu {
+        margin: 25px 0;
+        align-items: center;
+        text-align: center;
+    }
+
+    .o {
+        justify-content: center;
+    }
+
+    .centre {
+        text-align: center;
+        line-height: 1.6;
+    }
+}
+
+/* Très petits téléphones */
+@media screen and (max-width: 380px) {
+
+    ul {
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .haut h2 {
+        font-size: 21px;
+    }
+
+    .hume {
+        font-size: 23px;
+    }
+
+    .page {
+        padding: 30px 12px;
+    }
+
+    .corps {
+        padding: 0 12px;
+    }
+
+    .but {
+        max-width: 100%;
+    }
+}

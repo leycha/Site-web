@@ -690,3 +690,164 @@ a:hover {
         font-size: 12px;
     }
 }
+
+/* =====================================
+   RESPONSIVE - CORRECTIONS FINALES
+===================================== */
+
+/* TABLETTES */
+@media screen and (min-width: 601px) and (max-width: 992px) {
+
+    .header {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .banner {
+        gap: 20px;
+    }
+
+    .image img {
+        max-width: 300px;
+    }
+
+    .bouton,
+    .A,
+    .B {
+        width: auto;
+        min-width: 110px;
+        padding: 0 12px;
+    }
+
+    .parent {
+        margin: 35px 20px;
+    }
+
+    .E {
+        margin: 35px 20px;
+    }
+
+    .photo img {
+        width: 22%;
+    }
+
+    .form {
+        width: 45%;
+    }
+
+    .logo {
+        flex-wrap: wrap;
+        gap: 25px;
+        margin: 0 20px;
+    }
+
+    .final {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+}
+
+/* TÉLÉPHONES */
+@media screen and (max-width: 600px) {
+
+    .banner {
+        width: 100%;
+    }
+
+    .bouton,
+    .A,
+    .B {
+        width: auto;
+        min-width: 110px;
+        padding: 0 12px;
+    }
+
+    .invisible {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        gap: 20px 12px;
+    }
+
+    .lot {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+    }
+
+    .taille {
+        margin: 0 auto 10px;
+    }
+
+    .parent {
+        width: auto;
+    }
+
+    .fin {
+        width: 100%;
+    }
+
+    .photo img {
+        width: 42%;
+    }
+
+    .page form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .form {
+        width: 100%;
+        max-width: 350px;
+        margin: 0;
+    }
+
+    .page button {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .milieu {
+        width: auto;
+    }
+}
+
+/* PETITS TÉLÉPHONES */
+@media screen and (max-width: 380px) {
+
+    ul {
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .texte h1 {
+        font-size: 22px;
+    }
+
+    .bouton,
+    .A,
+    .B {
+        min-width: 100px;
+        font-size: 12px;
+    }
+
+    .invisible {
+        grid-template-columns: 1fr;
+    }
+
+    .H {
+        font-size: 19px;
+    }
+
+    .gris h2,
+    .bleue h2 {
+        font-size: 19px;
+    }
+
+    .photo img {
+        width: 75%;
+    }
+}

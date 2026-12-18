@@ -522,3 +522,546 @@ hr {
         font-size: 12px;
     }
 }
+
+/* ========================================
+   RESPONSIVE - TABLETTES
+======================================== */
+
+@media screen and (max-width: 992px) {
+
+    /* HEADER */
+    .header {
+        padding: 12px 4%;
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 95px;
+    }
+
+    .menu {
+        gap: 16px;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    /* BANNER */
+    .banner {
+        padding: 50px 4%;
+    }
+
+    .parent {
+        gap: 30px;
+    }
+
+    .pere {
+        width: 48%;
+        min-height: 330px;
+    }
+
+    .image-one {
+        height: 300px;
+    }
+
+    .image-two {
+        height: 190px;
+    }
+
+    .boxer {
+        width: 48%;
+    }
+
+    .boxer h2 {
+        font-size: 29px;
+    }
+
+    /* IMAGES */
+    .image {
+        width: 92%;
+        gap: 20px;
+    }
+
+    .image img {
+        height: 250px;
+    }
+
+    /* SERVICES */
+    .type {
+        width: 92%;
+        gap: 30px;
+    }
+
+    .type-text {
+        width: 42%;
+    }
+
+    .type-text h2 {
+        font-size: 26px;
+    }
+
+    .invisible {
+        width: 55%;
+        gap: 15px;
+    }
+
+    .icone {
+        height: 120px;
+    }
+
+    /* TEAM */
+    .typer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
+    }
+
+    .member img {
+        height: 280px;
+    }
+
+    /* FOOTER */
+    .milieu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* ========================================
+   RESPONSIVE - PETITES TABLETTES
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* HEADER */
+    .header {
+        flex-direction: column;
+        justify-content: center;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .menu .contact-link {
+        padding: 8px 13px;
+    }
+
+    /* BANNER */
+    .banner {
+        padding: 45px 5%;
+    }
+
+    .parent {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .pere {
+        width: 100%;
+        max-width: 520px;
+        min-height: 350px;
+    }
+
+    .image-one {
+        width: 78%;
+        height: 320px;
+    }
+
+    .image-two {
+        width: 45%;
+        height: 190px;
+    }
+
+    .boxer {
+        width: 100%;
+        max-width: 600px;
+        text-align: center;
+    }
+
+    .boxer h2 {
+        font-size: 30px;
+    }
+
+    /* IMAGES */
+    .image {
+        width: 90%;
+        margin: 50px auto;
+        gap: 15px;
+    }
+
+    .image img {
+        width: 50%;
+        height: 220px;
+    }
+
+    /* PRESENTATION */
+    .top {
+        width: 88%;
+        margin: 60px auto;
+    }
+
+    .top h2 {
+        font-size: 28px;
+    }
+
+    /* SERVICES */
+    .type {
+        width: 90%;
+        margin: 65px auto;
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .type-text {
+        width: 100%;
+        text-align: center;
+    }
+
+    .xa {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .type-text h2 {
+        font-size: 28px;
+    }
+
+    .invisible {
+        width: 100%;
+        max-width: 600px;
+        gap: 18px;
+    }
+
+    /* TEAM */
+    .team {
+        width: 90%;
+        margin: 70px auto;
+    }
+
+    .bo {
+        font-size: 29px;
+        margin-bottom: 30px;
+    }
+
+    .typer {
+        gap: 20px;
+    }
+
+    .member img {
+        height: 240px;
+    }
+
+    /* NEWSLETTER */
+    .page {
+        padding: 50px 20px;
+    }
+
+    .page h2 {
+        font-size: 27px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 35px 5% 20px;
+    }
+
+    .footer-logo {
+        gap: 20px;
+    }
+
+    .milieu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* ========================================
+   RESPONSIVE - TÉLÉPHONES
+======================================== */
+
+@media screen and (max-width: 600px) {
+
+    /* GÉNÉRAL */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* HEADER */
+    .header {
+        padding: 15px 15px;
+        gap: 14px;
+    }
+
+    .logo img {
+        width: 90px;
+    }
+
+    .menu {
+        gap: 10px 14px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .menu .contact-link {
+        padding: 7px 11px;
+    }
+
+    /* BANNER */
+    .banner {
+        padding: 35px 20px;
+    }
+
+    .parent {
+        gap: 25px;
+    }
+
+    .pere {
+        min-height: 270px;
+    }
+
+    .image-one {
+        width: 85%;
+        height: 250px;
+    }
+
+    .image-two {
+        width: 48%;
+        height: 145px;
+        border-width: 5px;
+    }
+
+    .boxer h2 {
+        font-size: 25px;
+    }
+
+    .boxer > p:last-child {
+        font-size: 14px;
+    }
+
+    .box {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+
+    /* IMAGES */
+    .image {
+        width: 90%;
+        margin: 40px auto;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .image img {
+        width: 100%;
+        height: 220px;
+    }
+
+    /* PRESENTATION */
+    .top {
+        width: 88%;
+        margin: 50px auto;
+    }
+
+    .top h2 {
+        font-size: 24px;
+        margin-bottom: 18px;
+    }
+
+    .top p {
+        font-size: 14px;
+    }
+
+    /* SERVICES */
+    .type {
+        width: 88%;
+        margin: 55px auto;
+        gap: 25px;
+    }
+
+    .type-text h2 {
+        font-size: 24px;
+    }
+
+    .type-text p {
+        font-size: 14px;
+    }
+
+    .bouton {
+        padding: 11px 23px;
+        font-size: 14px;
+    }
+
+    .invisible {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .lot {
+        padding: 12px 9px;
+    }
+
+    .icone {
+        height: 110px;
+        margin-bottom: 10px;
+    }
+
+    .pit {
+        font-size: 14px;
+    }
+
+    /* TEAM */
+    .team {
+        width: 88%;
+        margin: 60px auto;
+    }
+
+    .bo {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    .typer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 15px;
+    }
+
+    .member img {
+        height: 190px;
+    }
+
+    .member p {
+        font-size: 12px;
+    }
+
+    .member h3 {
+        font-size: 14px;
+    }
+
+    /* NEWSLETTER */
+    .page {
+        padding: 40px 18px;
+    }
+
+    .page h2 {
+        font-size: 23px;
+        margin-bottom: 22px;
+    }
+
+    .page form {
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .form {
+        width: 100%;
+        padding: 14px;
+    }
+
+    .page button {
+        width: 100%;
+        padding: 14px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 30px 20px 18px;
+    }
+
+    .footer-logo {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 13px;
+    }
+
+    .footer-logo img {
+        width: 95px;
+    }
+
+    .milieu {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .milieu > p {
+        font-size: 13px;
+    }
+
+    .o {
+        justify-content: center;
+    }
+
+    .footer hr {
+        margin: 25px 0 15px;
+    }
+
+    .copyright {
+        font-size: 11px;
+    }
+}
+
+
+/* ========================================
+   RESPONSIVE - PETITS TÉLÉPHONES
+======================================== */
+
+@media screen and (max-width: 380px) {
+
+    .menu {
+        gap: 9px 11px;
+    }
+
+    .menu a {
+        font-size: 11px;
+    }
+
+    .boxer h2 {
+        font-size: 22px;
+    }
+
+    .image img {
+        height: 190px;
+    }
+
+    .invisible {
+        gap: 9px;
+    }
+
+    .icone {
+        height: 90px;
+    }
+
+    .pit {
+        font-size: 12px;
+    }
+
+    .member img {
+        height: 155px;
+    }
+
+    .member h3 {
+        font-size: 12px;
+    }
+
+    .page h2 {
+        font-size: 21px;
+    }
+}

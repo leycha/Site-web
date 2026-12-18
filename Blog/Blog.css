@@ -685,3 +685,144 @@ hr {
         flex-direction: column;
     }
 }
+
+/* =====================================
+   AMÉLIORATIONS RESPONSIVE
+===================================== */
+
+/* Écrans intermédiaires */
+@media screen and (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .banner {
+        width: 90%;
+        gap: 25px;
+    }
+
+    .banner > img {
+        width: 45%;
+        height: 280px;
+    }
+
+    .article-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .milieu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Téléphones */
+@media screen and (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 15px;
+    }
+
+    .lieu {
+        padding: 30px 15px;
+    }
+
+    .search {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .search input,
+    .search button {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .banner {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .banner > img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .banner-content {
+        width: 100%;
+    }
+
+    .article-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .article-card > img {
+        height: 230px;
+    }
+
+    .page form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .page input,
+    .page button {
+        width: 100%;
+        max-width: 350px;
+        margin-left: 0;
+    }
+
+    .milieu {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .o {
+        justify-content: center;
+    }
+}
+
+/* Très petits téléphones */
+@media screen and (max-width: 380px) {
+
+    .intro h2 {
+        font-size: 23px;
+    }
+
+    .banner-content h2 {
+        font-size: 19px;
+    }
+
+    .lorem button {
+        min-width: 100px;
+        font-size: 11px;
+    }
+
+    .article-card h2 {
+        font-size: 17px;
+    }
+
+    .footer-logo {
+        flex-direction: column;
+    }
+}
